@@ -76,10 +76,7 @@ Everything profiled for Merge is published on APIs.io rather than in this reposi
 
 - [Merge](https://apis.io/apis/merge/merge/) — Merge is the connective infrastructure for production AI. Three product lines: Merge Unified (one API for HRIS, ATS, Accounting, CRM, Ticketing, File…
 - [Merge Subpackage Access Keys API](https://apis.io/apis/merge/merge-subpackage-accesskeys-api/) — The subpackage_accessKeys API from Merge — 4 operation(s) for subpackage_accesskeys.
-- [Merge Subpackage Account Details API](https://apis.io/apis/merge/merge-subpackage-accountdetails-api/) — The subpackage_accountDetails API from Merge — 8 operation(s) for subpackage_accountdetails.
 - [Merge Subpackage Accounting Periods API](https://apis.io/apis/merge/merge-subpackage-accountingperiods-api/) — The subpackage_accountingPeriods API from Merge — 2 operation(s) for subpackage_accountingperiods.
-- [Merge Subpackage Accounts API](https://apis.io/apis/merge/merge-subpackage-accounts-api/) — The subpackage_accounts API from Merge — 10 operation(s) for subpackage_accounts.
-- [Merge Subpackage Account Token API](https://apis.io/apis/merge/merge-subpackage-accounttoken-api/) — The subpackage_accountToken API from Merge — 16 operation(s) for subpackage_accounttoken.
 - [Merge Subpackage Activities API](https://apis.io/apis/merge/merge-subpackage-activities-api/) — The subpackage_activities API from Merge — 3 operation(s) for subpackage_activities.
 - [Merge Subpackage Addresses API](https://apis.io/apis/merge/merge-subpackage-addresses-api/) — The subpackage_addresses API from Merge — 1 operation(s) for subpackage_addresses.
 - [Merge Subpackage Application Credentials API](https://apis.io/apis/merge/merge-subpackage-applicationcredentials-api/) — The subpackage_applicationCredentials API from Merge — 2 operation(s) for subpackage_applicationcredentials.
@@ -87,11 +84,8 @@ Everything profiled for Merge is published on APIs.io rather than in this reposi
 - [Merge Subpackage Articles API](https://apis.io/apis/merge/merge-subpackage-articles-api/) — The subpackage_articles API from Merge — 2 operation(s) for subpackage_articles.
 - [Merge Subpackage Associations API](https://apis.io/apis/merge/merge-subpackage-associations-api/) — The subpackage_associations API from Merge — 2 operation(s) for subpackage_associations.
 - [Merge Subpackage Association Types API](https://apis.io/apis/merge/merge-subpackage-associationtypes-api/) — The subpackage_associationTypes API from Merge — 3 operation(s) for subpackage_associationtypes.
-- [Merge Subpackage Async Passthrough API](https://apis.io/apis/merge/merge-subpackage-asyncpassthrough-api/) — The subpackage_asyncPassthrough API from Merge — 16 operation(s) for subpackage_asyncpassthrough.
 - [Merge Subpackage Async Tasks API](https://apis.io/apis/merge/merge-subpackage-asynctasks-api/) — The subpackage_asyncTasks API from Merge — 1 operation(s) for subpackage_asynctasks.
-- [Merge Subpackage Attachments API](https://apis.io/apis/merge/merge-subpackage-attachments-api/) — The subpackage_attachments API from Merge — 12 operation(s) for subpackage_attachments.
 - [Merge Subpackage Audit Log API](https://apis.io/apis/merge/merge-subpackage-auditlog-api/) — The subpackage_auditLog API from Merge — 1 operation(s) for subpackage_auditlog.
-- [Merge Subpackage Audit Trail API](https://apis.io/apis/merge/merge-subpackage-audittrail-api/) — The subpackage_auditTrail API from Merge — 8 operation(s) for subpackage_audittrail.
 - [Merge Subpackage Available Actions API](https://apis.io/apis/merge/merge-subpackage-availableactions-api/) — The subpackage_availableActions API from Merge — 1 operation(s) for subpackage_availableactions.
 - [Merge Subpackage Balance Sheets API](https://apis.io/apis/merge/merge-subpackage-balancesheets-api/) — The subpackage_balanceSheets API from Merge — 2 operation(s) for subpackage_balancesheets.
 - [Merge Subpackage Bank Feed Accounts API](https://apis.io/apis/merge/merge-subpackage-bankfeedaccounts-api/) — The subpackage_bankFeedAccounts API from Merge — 3 operation(s) for subpackage_bankfeedaccounts.
@@ -105,7 +99,6 @@ Everything profiled for Merge is published on APIs.io rather than in this reposi
 - [Merge Subpackage Companies API](https://apis.io/apis/merge/merge-subpackage-companies-api/) — The subpackage_companies API from Merge — 2 operation(s) for subpackage_companies.
 - [Merge Subpackage Company Info API](https://apis.io/apis/merge/merge-subpackage-companyinfo-api/) — The subpackage_companyInfo API from Merge — 2 operation(s) for subpackage_companyinfo.
 - [Merge Subpackage Connectors API](https://apis.io/apis/merge/merge-subpackage-connectors-api/) — The subpackage_connectors API from Merge — 2 operation(s) for subpackage_connectors.
-- [Merge Subpackage Contacts API](https://apis.io/apis/merge/merge-subpackage-contacts-api/) — The subpackage_contacts API from Merge — 14 operation(s) for subpackage_contacts.
 - [Merge Subpackage Containers API](https://apis.io/apis/merge/merge-subpackage-containers-api/) — The subpackage_containers API from Merge — 2 operation(s) for subpackage_containers.
 - [Merge Subpackage Conversations API](https://apis.io/apis/merge/merge-subpackage-conversations-api/) — The subpackage_conversations API from Merge — 3 operation(s) for subpackage_conversations.
 - [Merge Subpackage Credentials API](https://apis.io/apis/merge/merge-subpackage-credentials-api/) — The subpackage_credentials API from Merge — 1 operation(s) for subpackage_credentials.
@@ -113,30 +106,23 @@ Everything profiled for Merge is published on APIs.io rather than in this reposi
 - [Merge Subpackage Custom Object Classes API](https://apis.io/apis/merge/merge-subpackage-customobjectclasses-api/) — The subpackage_customObjectClasses API from Merge — 2 operation(s) for subpackage_customobjectclasses.
 - [Merge Subpackage Custom Objects API](https://apis.io/apis/merge/merge-subpackage-customobjects-api/) — The subpackage_customObjects API from Merge — 4 operation(s) for subpackage_customobjects.
 - [Merge Subpackage Custom Regex Rules API](https://apis.io/apis/merge/merge-subpackage-customregexrules-api/) — The subpackage_customRegexRules API from Merge — 4 operation(s) for subpackage_customregexrules.
-- [Merge Subpackage Delete Account API](https://apis.io/apis/merge/merge-subpackage-deleteaccount-api/) — The subpackage_deleteAccount API from Merge — 8 operation(s) for subpackage_deleteaccount.
 - [Merge Subpackage Departments API](https://apis.io/apis/merge/merge-subpackage-departments-api/) — The subpackage_departments API from Merge — 2 operation(s) for subpackage_departments.
 - [Merge Subpackage Dependents API](https://apis.io/apis/merge/merge-subpackage-dependents-api/) — The subpackage_dependents API from Merge — 2 operation(s) for subpackage_dependents.
 - [Merge Subpackage Drives API](https://apis.io/apis/merge/merge-subpackage-drives-api/) — The subpackage_drives API from Merge — 2 operation(s) for subpackage_drives.
 - [Merge Subpackage Eeocs API](https://apis.io/apis/merge/merge-subpackage-eeocs-api/) — The subpackage_eeocs API from Merge — 2 operation(s) for subpackage_eeocs.
 - [Merge Subpackage Embeddings API](https://apis.io/apis/merge/merge-subpackage-embeddings-api/) — The subpackage_embeddings API from Merge — 1 operation(s) for subpackage_embeddings.
 - [Merge Subpackage Employee Payroll Runs API](https://apis.io/apis/merge/merge-subpackage-employeepayrollruns-api/) — The subpackage_employeePayrollRuns API from Merge — 2 operation(s) for subpackage_employeepayrollruns.
-- [Merge Subpackage Employees API](https://apis.io/apis/merge/merge-subpackage-employees-api/) — The subpackage_employees API from Merge — 6 operation(s) for subpackage_employees.
 - [Merge Subpackage Employer Benefits API](https://apis.io/apis/merge/merge-subpackage-employerbenefits-api/) — The subpackage_employerBenefits API from Merge — 2 operation(s) for subpackage_employerbenefits.
 - [Merge Subpackage Employments API](https://apis.io/apis/merge/merge-subpackage-employments-api/) — The subpackage_employments API from Merge — 2 operation(s) for subpackage_employments.
 - [Merge Subpackage Engagements API](https://apis.io/apis/merge/merge-subpackage-engagements-api/) — The subpackage_engagements API from Merge — 5 operation(s) for subpackage_engagements.
 - [Merge Subpackage Engagement Types API](https://apis.io/apis/merge/merge-subpackage-engagementtypes-api/) — The subpackage_engagementTypes API from Merge — 3 operation(s) for subpackage_engagementtypes.
 - [Merge Subpackage Expense Reports API](https://apis.io/apis/merge/merge-subpackage-expensereports-api/) — The subpackage_expenseReports API from Merge — 6 operation(s) for subpackage_expensereports.
 - [Merge Subpackage Expenses API](https://apis.io/apis/merge/merge-subpackage-expenses-api/) — The subpackage_expenses API from Merge — 7 operation(s) for subpackage_expenses.
-- [Merge Subpackage Field Mapping API](https://apis.io/apis/merge/merge-subpackage-fieldmapping-api/) — The subpackage_fieldMapping API from Merge — 30 operation(s) for subpackage_fieldmapping.
 - [Merge Subpackage Files API](https://apis.io/apis/merge/merge-subpackage-files-api/) — The subpackage_files API from Merge — 6 operation(s) for subpackage_files.
 - [Merge Subpackage Folders API](https://apis.io/apis/merge/merge-subpackage-folders-api/) — The subpackage_folders API from Merge — 3 operation(s) for subpackage_folders.
-- [Merge Subpackage Force Resync API](https://apis.io/apis/merge/merge-subpackage-forceresync-api/) — The subpackage_forceResync API from Merge — 8 operation(s) for subpackage_forceresync.
-- [Merge Subpackage Generate Key API](https://apis.io/apis/merge/merge-subpackage-generatekey-api/) — The subpackage_generateKey API from Merge — 8 operation(s) for subpackage_generatekey.
-- [Merge Subpackage Groups API](https://apis.io/apis/merge/merge-subpackage-groups-api/) — The subpackage_groups API from Merge — 9 operation(s) for subpackage_groups.
 - [Merge Subpackage Income Statements API](https://apis.io/apis/merge/merge-subpackage-incomestatements-api/) — The subpackage_incomeStatements API from Merge — 2 operation(s) for subpackage_incomestatements.
 - [Merge Subpackage Interviews API](https://apis.io/apis/merge/merge-subpackage-interviews-api/) — The subpackage_interviews API from Merge — 3 operation(s) for subpackage_interviews.
 - [Merge Subpackage Invoices API](https://apis.io/apis/merge/merge-subpackage-invoices-api/) — The subpackage_invoices API from Merge — 8 operation(s) for subpackage_invoices.
-- [Merge Subpackage Issues API](https://apis.io/apis/merge/merge-subpackage-issues-api/) — The subpackage_issues API from Merge — 16 operation(s) for subpackage_issues.
 - [Merge Subpackage Item Fulfillments API](https://apis.io/apis/merge/merge-subpackage-itemfulfillments-api/) — The subpackage_itemFulfillments API from Merge — 6 operation(s) for subpackage_itemfulfillments.
 - [Merge Subpackage Items API](https://apis.io/apis/merge/merge-subpackage-items-api/) — The subpackage_items API from Merge — 4 operation(s) for subpackage_items.
 - [Merge Subpackage Job Interview Stages API](https://apis.io/apis/merge/merge-subpackage-jobinterviewstages-api/) — The subpackage_jobInterviewStages API from Merge — 2 operation(s) for subpackage_jobinterviewstages.
@@ -144,8 +130,6 @@ Everything profiled for Merge is published on APIs.io rather than in this reposi
 - [Merge Subpackage Jobs API](https://apis.io/apis/merge/merge-subpackage-jobs-api/) — The subpackage_jobs API from Merge — 3 operation(s) for subpackage_jobs.
 - [Merge Subpackage Journal Entries API](https://apis.io/apis/merge/merge-subpackage-journalentries-api/) — The subpackage_journalEntries API from Merge — 5 operation(s) for subpackage_journalentries.
 - [Merge Subpackage Leads API](https://apis.io/apis/merge/merge-subpackage-leads-api/) — The subpackage_leads API from Merge — 4 operation(s) for subpackage_leads.
-- [Merge Subpackage Linked Accounts API](https://apis.io/apis/merge/merge-subpackage-linkedaccounts-api/) — The subpackage_linkedAccounts API from Merge — 8 operation(s) for subpackage_linkedaccounts.
-- [Merge Subpackage Link Token API](https://apis.io/apis/merge/merge-subpackage-linktoken-api/) — The subpackage_linkToken API from Merge — 9 operation(s) for subpackage_linktoken.
 - [Merge Subpackage Locations API](https://apis.io/apis/merge/merge-subpackage-locations-api/) — The subpackage_locations API from Merge — 2 operation(s) for subpackage_locations.
 - [Merge Subpackage MCP API](https://apis.io/apis/merge/merge-subpackage-mcp-api/) — The subpackage_mcp API from Merge — 1 operation(s) for subpackage_mcp.
 - [Merge Subpackage Messages API](https://apis.io/apis/merge/merge-subpackage-messages-api/) — The subpackage_messages API from Merge — 3 operation(s) for subpackage_messages.
@@ -154,7 +138,6 @@ Everything profiled for Merge is published on APIs.io rather than in this reposi
 - [Merge Subpackage Offers API](https://apis.io/apis/merge/merge-subpackage-offers-api/) — The subpackage_offers API from Merge — 2 operation(s) for subpackage_offers.
 - [Merge Subpackage Offices API](https://apis.io/apis/merge/merge-subpackage-offices-api/) — The subpackage_offices API from Merge — 2 operation(s) for subpackage_offices.
 - [Merge Subpackage Opportunities API](https://apis.io/apis/merge/merge-subpackage-opportunities-api/) — The subpackage_opportunities API from Merge — 5 operation(s) for subpackage_opportunities.
-- [Merge Subpackage Passthrough API](https://apis.io/apis/merge/merge-subpackage-passthrough-api/) — The subpackage_passthrough API from Merge — 8 operation(s) for subpackage_passthrough.
 - [Merge Subpackage Pay Groups API](https://apis.io/apis/merge/merge-subpackage-paygroups-api/) — The subpackage_payGroups API from Merge — 2 operation(s) for subpackage_paygroups.
 - [Merge Subpackage Payment Methods API](https://apis.io/apis/merge/merge-subpackage-paymentmethods-api/) — The subpackage_paymentMethods API from Merge — 2 operation(s) for subpackage_paymentmethods.
 - [Merge Subpackage Payments API](https://apis.io/apis/merge/merge-subpackage-payments-api/) — The subpackage_payments API from Merge — 6 operation(s) for subpackage_payments.
@@ -163,19 +146,15 @@ Everything profiled for Merge is published on APIs.io rather than in this reposi
 - [Merge Subpackage Phone Numbers API](https://apis.io/apis/merge/merge-subpackage-phonenumbers-api/) — The subpackage_phoneNumbers API from Merge — 1 operation(s) for subpackage_phonenumbers.
 - [Merge Subpackage Projects API](https://apis.io/apis/merge/merge-subpackage-projects-api/) — The subpackage_projects API from Merge — 2 operation(s) for subpackage_projects.
 - [Merge Subpackage Purchase Orders API](https://apis.io/apis/merge/merge-subpackage-purchaseorders-api/) — The subpackage_purchaseOrders API from Merge — 5 operation(s) for subpackage_purchaseorders.
-- [Merge Subpackage Regenerate Key API](https://apis.io/apis/merge/merge-subpackage-regeneratekey-api/) — The subpackage_regenerateKey API from Merge — 8 operation(s) for subpackage_regeneratekey.
 - [Merge Subpackage Registered Users API](https://apis.io/apis/merge/merge-subpackage-registeredusers-api/) — The subpackage_registeredUsers API from Merge — 2 operation(s) for subpackage_registeredusers.
 - [Merge Subpackage Reject Reasons API](https://apis.io/apis/merge/merge-subpackage-rejectreasons-api/) — The subpackage_rejectReasons API from Merge — 2 operation(s) for subpackage_rejectreasons.
 - [Merge Subpackage Responses API](https://apis.io/apis/merge/merge-subpackage-responses-api/) — The subpackage_responses API from Merge — 1 operation(s) for subpackage_responses.
 - [Merge Subpackage Roles API](https://apis.io/apis/merge/merge-subpackage-roles-api/) — The subpackage_roles API from Merge — 2 operation(s) for subpackage_roles.
 - [Merge Subpackage Routing API](https://apis.io/apis/merge/merge-subpackage-routing-api/) — The subpackage_routing API from Merge — 2 operation(s) for subpackage_routing.
 - [Merge Subpackage Sales Orders API](https://apis.io/apis/merge/merge-subpackage-salesorders-api/) — The subpackage_salesOrders API from Merge — 7 operation(s) for subpackage_salesorders.
-- [Merge Subpackage Scopes API](https://apis.io/apis/merge/merge-subpackage-scopes-api/) — The subpackage_scopes API from Merge — 16 operation(s) for subpackage_scopes.
 - [Merge Subpackage Scorecards API](https://apis.io/apis/merge/merge-subpackage-scorecards-api/) — The subpackage_scorecards API from Merge — 2 operation(s) for subpackage_scorecards.
 - [Merge Subpackage Stages API](https://apis.io/apis/merge/merge-subpackage-stages-api/) — The subpackage_stages API from Merge — 3 operation(s) for subpackage_stages.
 - [Merge Subpackage Standard Entity Rules API](https://apis.io/apis/merge/merge-subpackage-standardentityrules-api/) — The subpackage_standardEntityRules API from Merge — 4 operation(s) for subpackage_standardentityrules.
-- [Merge Subpackage Sync Status API](https://apis.io/apis/merge/merge-subpackage-syncstatus-api/) — The subpackage_syncStatus API from Merge — 8 operation(s) for subpackage_syncstatus.
-- [Merge Subpackage Tags API](https://apis.io/apis/merge/merge-subpackage-tags-api/) — The subpackage_tags API from Merge — 4 operation(s) for subpackage_tags.
 - [Merge Subpackage Tasks API](https://apis.io/apis/merge/merge-subpackage-tasks-api/) — The subpackage_tasks API from Merge — 5 operation(s) for subpackage_tasks.
 - [Merge Subpackage Tax Rates API](https://apis.io/apis/merge/merge-subpackage-taxrates-api/) — The subpackage_taxRates API from Merge — 2 operation(s) for subpackage_taxrates.
 - [Merge Subpackage Teams API](https://apis.io/apis/merge/merge-subpackage-teams-api/) — The subpackage_teams API from Merge — 2 operation(s) for subpackage_teams.
@@ -188,10 +167,31 @@ Everything profiled for Merge is published on APIs.io rather than in this reposi
 - [Merge Subpackage Tool Search API](https://apis.io/apis/merge/merge-subpackage-toolsearch-api/) — The subpackage_toolSearch API from Merge — 1 operation(s) for subpackage_toolsearch.
 - [Merge Subpackage Tracking Categories API](https://apis.io/apis/merge/merge-subpackage-trackingcategories-api/) — The subpackage_trackingCategories API from Merge — 2 operation(s) for subpackage_trackingcategories.
 - [Merge Subpackage Transactions API](https://apis.io/apis/merge/merge-subpackage-transactions-api/) — The subpackage_transactions API from Merge — 2 operation(s) for subpackage_transactions.
-- [Merge Subpackage Users API](https://apis.io/apis/merge/merge-subpackage-users-api/) — The subpackage_users API from Merge — 14 operation(s) for subpackage_users.
 - [Merge Subpackage Vendor Credits API](https://apis.io/apis/merge/merge-subpackage-vendorcredits-api/) — The subpackage_vendorCredits API from Merge — 5 operation(s) for subpackage_vendorcredits.
 - [Merge Subpackage Vendors API](https://apis.io/apis/merge/merge-subpackage-vendors-api/) — The subpackage_vendors API from Merge — 2 operation(s) for subpackage_vendors.
 - [Merge Hris API](https://apis.io/apis/merge/merge-hris-api/) — The Hris API from Merge — 4 operation(s) for hris.
+- [Merge Subpackage Account Details API](https://apis.io/apis/merge/merge-subpackage-accountdetails-api/) — The subpackage_accountDetails API from Merge, for subpackage_accountdetails.
+- [Merge Subpackage Accounts API](https://apis.io/apis/merge/merge-subpackage-accounts-api/) — The subpackage_accounts API from Merge, for subpackage_accounts.
+- [Merge Subpackage Account Token API](https://apis.io/apis/merge/merge-subpackage-accounttoken-api/) — The subpackage_accountToken API from Merge, for subpackage_accounttoken.
+- [Merge Subpackage Async Passthrough API](https://apis.io/apis/merge/merge-subpackage-asyncpassthrough-api/) — The subpackage_asyncPassthrough API from Merge, for subpackage_asyncpassthrough.
+- [Merge Subpackage Attachments API](https://apis.io/apis/merge/merge-subpackage-attachments-api/) — The subpackage_attachments API from Merge, for subpackage_attachments.
+- [Merge Subpackage Audit Trail API](https://apis.io/apis/merge/merge-subpackage-audittrail-api/) — The subpackage_auditTrail API from Merge, for subpackage_audittrail.
+- [Merge Subpackage Contacts API](https://apis.io/apis/merge/merge-subpackage-contacts-api/) — The subpackage_contacts API from Merge, for subpackage_contacts.
+- [Merge Subpackage Delete Account API](https://apis.io/apis/merge/merge-subpackage-deleteaccount-api/) — The subpackage_deleteAccount API from Merge, for subpackage_deleteaccount.
+- [Merge Subpackage Employees API](https://apis.io/apis/merge/merge-subpackage-employees-api/) — The subpackage_employees API from Merge, for subpackage_employees.
+- [Merge Subpackage Field Mapping API](https://apis.io/apis/merge/merge-subpackage-fieldmapping-api/) — The subpackage_fieldMapping API from Merge, for subpackage_fieldmapping.
+- [Merge Subpackage Force Resync API](https://apis.io/apis/merge/merge-subpackage-forceresync-api/) — The subpackage_forceResync API from Merge, for subpackage_forceresync.
+- [Merge Subpackage Generate Key API](https://apis.io/apis/merge/merge-subpackage-generatekey-api/) — The subpackage_generateKey API from Merge, for subpackage_generatekey.
+- [Merge Subpackage Groups API](https://apis.io/apis/merge/merge-subpackage-groups-api/) — The subpackage_groups API from Merge, for subpackage_groups.
+- [Merge Subpackage Issues API](https://apis.io/apis/merge/merge-subpackage-issues-api/) — The subpackage_issues API from Merge, for subpackage_issues.
+- [Merge Subpackage Linked Accounts API](https://apis.io/apis/merge/merge-subpackage-linkedaccounts-api/) — The subpackage_linkedAccounts API from Merge, for subpackage_linkedaccounts.
+- [Merge Subpackage Link Token API](https://apis.io/apis/merge/merge-subpackage-linktoken-api/) — The subpackage_linkToken API from Merge, for subpackage_linktoken.
+- [Merge Subpackage Passthrough API](https://apis.io/apis/merge/merge-subpackage-passthrough-api/) — The subpackage_passthrough API from Merge, for subpackage_passthrough.
+- [Merge Subpackage Regenerate Key API](https://apis.io/apis/merge/merge-subpackage-regeneratekey-api/) — The subpackage_regenerateKey API from Merge, for subpackage_regeneratekey.
+- [Merge Subpackage Scopes API](https://apis.io/apis/merge/merge-subpackage-scopes-api/) — The subpackage_scopes API from Merge, for subpackage_scopes.
+- [Merge Subpackage Sync Status API](https://apis.io/apis/merge/merge-subpackage-syncstatus-api/) — The subpackage_syncStatus API from Merge, for subpackage_syncstatus.
+- [Merge Subpackage Tags API](https://apis.io/apis/merge/merge-subpackage-tags-api/) — The subpackage_tags API from Merge, for subpackage_tags.
+- [Merge Subpackage Users API](https://apis.io/apis/merge/merge-subpackage-users-api/) — The subpackage_users API from Merge, for subpackage_users.
 
 ### Published properties
 
@@ -281,7 +281,7 @@ Data models expressed in JSON Structure.
 - [Merge Structure](https://apis.io/json-structure/merge/merge-structure/)
 - [Ticketing Api Ticket Structure](https://apis.io/json-structure/merge/ticketing-api-ticket-structure/)
 
-#### JSON-LD (10)
+#### JSON-LD (11)
 
 Linked-data contexts for the provider's vocabulary.
 
@@ -289,6 +289,7 @@ Linked-data contexts for the provider's vocabulary.
 - [Merge Agent Handler Context](https://apis.io/jsonld/merge/merge-agent-handler-context/)
 - [Merge Ats Api Context](https://apis.io/jsonld/merge/merge-ats-api-context/)
 - [Merge Chat Api Context](https://apis.io/jsonld/merge/merge-chat-api-context/)
+- [Merge Context](https://apis.io/jsonld/merge/merge-context/)
 - [Merge Crm Api Context](https://apis.io/jsonld/merge/merge-crm-api-context/)
 - [Merge File Storage Api Context](https://apis.io/jsonld/merge/merge-file-storage-api-context/)
 - [Merge Gateway Context](https://apis.io/jsonld/merge/merge-gateway-context/)
@@ -349,42 +350,43 @@ Postman and Open Collection request collections.
 - [Accounting subpackage_candidates API](https://apis.io/collections/merge/open-merge-subpackage-candidates-api/)
 - …and 102 more published on APIs.io
 
-#### Overlays (117)
+#### Overlays (129)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Merge Hris Api Certification Overlay](https://apis.io/overlays/merge/merge-hris-api-certification-overlay/)
 - [Merge Hris Api Phrasing Overlay](https://apis.io/overlays/merge/merge-hris-api-phrasing-overlay/)
+- [Merge Subpackage Accesskeys Api Certification Overlay](https://apis.io/overlays/merge/merge-subpackage-accesskeys-api-certification-overlay/)
 - [Merge Subpackage Accesskeys Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-accesskeys-api-phrasing-overlay/)
+- [Merge Subpackage Accountdetails Api Certification Overlay](https://apis.io/overlays/merge/merge-subpackage-accountdetails-api-certification-overlay/)
 - [Merge Subpackage Accountdetails Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-accountdetails-api-phrasing-overlay/)
+- [Merge Subpackage Accountingperiods Api Certification Overlay](https://apis.io/overlays/merge/merge-subpackage-accountingperiods-api-certification-overlay/)
 - [Merge Subpackage Accountingperiods Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-accountingperiods-api-phrasing-overlay/)
+- [Merge Subpackage Accounts Api Certification Overlay](https://apis.io/overlays/merge/merge-subpackage-accounts-api-certification-overlay/)
 - [Merge Subpackage Accounts Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-accounts-api-phrasing-overlay/)
 - [Merge Subpackage Accounttoken Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-accounttoken-api-phrasing-overlay/)
+- [Merge Subpackage Activities Api Certification Overlay](https://apis.io/overlays/merge/merge-subpackage-activities-api-certification-overlay/)
 - [Merge Subpackage Activities Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-activities-api-phrasing-overlay/)
 - [Merge Subpackage Addresses Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-addresses-api-phrasing-overlay/)
+- [Merge Subpackage Applicationcredentials Api Certification Overlay](https://apis.io/overlays/merge/merge-subpackage-applicationcredentials-api-certification-overlay/)
 - [Merge Subpackage Applicationcredentials Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-applicationcredentials-api-phrasing-overlay/)
+- [Merge Subpackage Applications Api Certification Overlay](https://apis.io/overlays/merge/merge-subpackage-applications-api-certification-overlay/)
 - [Merge Subpackage Applications Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-applications-api-phrasing-overlay/)
+- [Merge Subpackage Articles Api Certification Overlay](https://apis.io/overlays/merge/merge-subpackage-articles-api-certification-overlay/)
 - [Merge Subpackage Articles Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-articles-api-phrasing-overlay/)
 - [Merge Subpackage Associations Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-associations-api-phrasing-overlay/)
 - [Merge Subpackage Associationtypes Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-associationtypes-api-phrasing-overlay/)
 - [Merge Subpackage Asyncpassthrough Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-asyncpassthrough-api-phrasing-overlay/)
 - [Merge Subpackage Asynctasks Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-asynctasks-api-phrasing-overlay/)
-- [Merge Subpackage Attachments Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-attachments-api-phrasing-overlay/)
-- [Merge Subpackage Auditlog Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-auditlog-api-phrasing-overlay/)
-- [Merge Subpackage Audittrail Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-audittrail-api-phrasing-overlay/)
-- [Merge Subpackage Availableactions Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-availableactions-api-phrasing-overlay/)
-- [Merge Subpackage Balancesheets Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-balancesheets-api-phrasing-overlay/)
-- [Merge Subpackage Bankfeedaccounts Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-bankfeedaccounts-api-phrasing-overlay/)
-- [Merge Subpackage Bankfeedtransactions Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-bankfeedtransactions-api-phrasing-overlay/)
-- [Merge Subpackage Bankinfo Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-bankinfo-api-phrasing-overlay/)
-- [Merge Subpackage Benefits Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-benefits-api-phrasing-overlay/)
-- [Merge Subpackage Candidates Api Phrasing Overlay](https://apis.io/overlays/merge/merge-subpackage-candidates-api-phrasing-overlay/)
-- …and 92 more published on APIs.io
+- [Merge Subpackage Attachments Api Certification Overlay](https://apis.io/overlays/merge/merge-subpackage-attachments-api-certification-overlay/)
+- …and 104 more published on APIs.io
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Merge — jsonschema rules](https://apis.io/rules/merge/merge-jsonschema-spectral-rules/)
+- [Merge API Rules](https://apis.io/rules/merge/merge-rules/)
 - [Merge API Rules](https://apis.io/rules/merge/merge-spectral-rules/)
 
 #### Security (4)
@@ -427,24 +429,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Changelog](https://www.merge.dev/changelog)
 - [Blog](https://www.merge.dev/blog)
 - [Security](https://www.merge.dev/security)
+- [Compliance](https://trust.merge.dev/)
 - [Terms of service](https://www.merge.dev/legal/terms)
 - [Privacy policy](https://www.merge.dev/legal/privacy-policy)
 - [Status](https://status.merge.dev/)
 
 ## API Evangelist rating
 
-**Kin Score 72.3** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 75.3** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 81.7 |
-| Contract quality | 64.0 |
+| Contract quality | 75.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 78.9 |
+| Operational transparency | 71.4 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 84.2 |
+| Access clarity | 89.4 |
 
-**Agent readiness 52.2** — agent-ready (gated down from agent-native)
+**Agent readiness 54.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -462,13 +465,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
