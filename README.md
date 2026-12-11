@@ -234,7 +234,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Merge Agentic Access](https://apis.io/agentic-access/merge/merge-agentic-access/)
 
-#### JSON Schema (1035)
+#### JSON Schema (1080)
 
 The data models the API reads and writes.
 
@@ -252,6 +252,9 @@ The data models the API reads and writes.
 - [AccessKeyCreate](https://apis.io/schemas/merge/merge-accesskeycreate/)
 - [AccessRoleEnum](https://apis.io/schemas/merge/merge-accessroleenum/)
 - [Account](https://apis.io/schemas/merge/merge-account/)
+- [AccountDetails](https://apis.io/schemas/merge/merge-account-details/)
+- [AccountResponse](https://apis.io/schemas/merge/merge-account-response/)
+- [AccountToken](https://apis.io/schemas/merge/merge-account-token/)
 - [AccountAccountTypeEnum](https://apis.io/schemas/merge/merge-accountaccounttypeenum/)
 - [AccountDetails](https://apis.io/schemas/merge/merge-accountdetails/)
 - [AccountDetailsAndActions](https://apis.io/schemas/merge/merge-accountdetailsandactions/)
@@ -259,11 +262,8 @@ The data models the API reads and writes.
 - [AccountDetailsAndActionsStatusEnum](https://apis.io/schemas/merge/merge-accountdetailsandactionsstatusenum/)
 - [AccountEndpointRequest](https://apis.io/schemas/merge/merge-accountendpointrequest/)
 - [AccountFieldMappings](https://apis.io/schemas/merge/merge-accountfieldmappings/)
-- [AccountingAttachment](https://apis.io/schemas/merge/merge-accountingattachment/)
-- [AccountingAttachmentEndpointRequest](https://apis.io/schemas/merge/merge-accountingattachmentendpointrequest/)
-- [AccountingAttachmentFieldMappings](https://apis.io/schemas/merge/merge-accountingattachmentfieldmappings/)
-- [AccountingAttachmentRequest](https://apis.io/schemas/merge/merge-accountingattachmentrequest/)
-- …and 1010 more published on APIs.io
+- [AccountingAttachment](https://apis.io/schemas/merge/merge-accounting-attachment/)
+- …and 1055 more published on APIs.io
 
 #### JSON Structure (11)
 
